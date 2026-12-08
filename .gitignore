@@ -1,0 +1,38 @@
+# 用户配置（可能包含账户信息 / Client ID）
+launcher_config.json
+launcher_settings.json
+*.token
+.env
+
+# 游戏数据与运行日志
+.minecraft/
+logs/
+*.log
+
+# 打包产物
+build/
+dist/
+release/
+_internal/
+*.exe
+*.zip
+*.jar
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 旧版启动器源码（已由 pcl_launcher.py / launcher_core.py 取代）
+auto_deps.py
+auto_import.py
+launcher_pyside.py
+launcher_ui.py
+mod_manager.py
+server.py
+
+# 编辑器 / 系统临时文件
+.workbuddy/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
