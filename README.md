@@ -30,6 +30,5 @@ python build_portable.py
 
 ## 说明
 
-- 配置文件、账户信息和打包产物不会随仓库提交
 - 微软登录需在设置中填写已获 Mojang 批准的 Client ID 与回调地址
 - 外置登录需将 `authlib-injector.jar` 放在程序目录
